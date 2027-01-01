@@ -1,6 +1,6 @@
 {
 	"name": "@wizmessage/n8n-nodes-wizmessage",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n community node for WizMessage: send WhatsApp messages and templates, and start workflows from replies and delivery reports.",
 	"license": "MIT",
 	"homepage": "https://wizmessage.com/developers",
