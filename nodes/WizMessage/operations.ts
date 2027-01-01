@@ -151,11 +151,13 @@ const sendList: Operation = async function (i) {
 const sendContact: Operation = async function (i) {
 	const { company, email, jobTitle } = collection(this, 'additionalFields', i);
 	const phone = phoneParameter.call(this, 'contactPhone', i);
+	const name = text(this, 'contactName', i);
 	const org = compact({ company, title: jobTitle });
 	return await send.call(this, 'contacts', i, {
 		contacts: [
 			{
-				name: { formatted_name: text(this, 'contactName', i) },
+				// WhatsApp refuses a card that has only the formatted name (error 131009).
+				name: { formatted_name: name, first_name: name },
 				// With wa_id the card has a button to write to the person.
 				phones: [{ phone, type: 'WORK', wa_id: phone.slice(1) }],
 				...(email ? { emails: [{ email, type: 'WORK' }] } : {}),

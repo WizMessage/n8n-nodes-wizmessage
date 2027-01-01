@@ -211,7 +211,7 @@ test('send contact card', async () => {
 	assert.equal(requests[0].url, '/messages/contacts');
 	assert.deepEqual(json().contacts, [
 		{
-			name: { formatted_name: 'Riya Example' },
+			name: { formatted_name: 'Riya Example', first_name: 'Riya Example' },
 			phones: [{ phone: '+447700900456', type: 'WORK', wa_id: '447700900456' }],
 			emails: [{ email: 'riya@example.com', type: 'WORK' }],
 			org: { company: 'Example Shop' },
