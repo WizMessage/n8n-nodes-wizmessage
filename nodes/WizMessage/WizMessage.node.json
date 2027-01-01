@@ -1,0 +1,13 @@
+{
+	"node": "@wizmessage/n8n-nodes-wizmessage.wizMessage",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Communication", "Marketing & Content"],
+	"alias": ["WhatsApp", "WhatsApp Business", "Message", "Template", "Chat"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://wizmessage.com/developers/authentication" }],
+		"primaryDocumentation": [
+			{ "url": "https://github.com/WizMessage/n8n-nodes-wizmessage?tab=readme-ov-file" }
+		]
+	}
+}

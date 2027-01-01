@@ -1,0 +1,31 @@
+{
+	"name": "Answer a WhatsApp message",
+	"nodes": [
+		{
+			"parameters": { "events": ["message.received"] },
+			"id": "5a0c0c1e-6a55-4a0e-9a51-0f6f5d1c0001",
+			"name": "WizMessage Trigger",
+			"type": "@wizmessage/n8n-nodes-wizmessage.wizMessageTrigger",
+			"typeVersion": 1,
+			"position": [0, 0]
+		},
+		{
+			"parameters": {
+				"resource": "message",
+				"operation": "sendText",
+				"to": "={{ $json.data.from }}",
+				"text": "=Hello {{ $json.data.contact.name }}, thank you for your message. We will answer soon.",
+				"additionalFields": {}
+			},
+			"id": "5a0c0c1e-6a55-4a0e-9a51-0f6f5d1c0002",
+			"name": "WizMessage",
+			"type": "@wizmessage/n8n-nodes-wizmessage.wizMessage",
+			"typeVersion": 1,
+			"position": [240, 0]
+		}
+	],
+	"connections": {
+		"WizMessage Trigger": { "main": [[{ "node": "WizMessage", "type": "main", "index": 0 }]] }
+	},
+	"settings": {}
+}

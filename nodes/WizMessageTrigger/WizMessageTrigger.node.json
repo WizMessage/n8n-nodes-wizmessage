@@ -1,0 +1,20 @@
+{
+	"node": "@wizmessage/n8n-nodes-wizmessage.wizMessageTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Communication"],
+	"alias": [
+		"WhatsApp",
+		"WhatsApp Business",
+		"Webhook",
+		"Reply",
+		"Incoming Message",
+		"Delivery Report"
+	],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://wizmessage.com/developers/authentication" }],
+		"primaryDocumentation": [
+			{ "url": "https://github.com/WizMessage/n8n-nodes-wizmessage?tab=readme-ov-file" }
+		]
+	}
+}
